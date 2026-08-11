@@ -1,0 +1,10 @@
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+shap
+h5py
+astropy
+jupyter
+notebook
